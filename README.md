@@ -6,28 +6,15 @@
 
 ### `whoami` — System Info
 
-```json
-{
-  "name": "Anggaraardana",
-  "role": "Informatics Engineering Student",
-  "location": "Lumajang, East Java, Indonesia",
-  "currently_building": [
-    "WarungFlow (Mini-POS & Kitchen Queue)",
-    "Modular PHP/MySQL Apps"
-  ],
-  "interests": [
-    "Full-Stack Web",
-    "Algorithms & Numerical Methods",
-    "Computer Networking",
-    "Linux OS"
-  ],
-  "hobbies": [
-    "Wrestling & Gym",
-    "Acoustic Bass",
-    "Gaming"
-  ]
-}
-```
+| | Info |
+| :--- | :--- |
+| **Name** | Anggaraardana |
+| **Role** | Informatics Engineering Student |
+| **Location** | Lumajang, East Java, Indonesia |
+| **Currently Building** | WarungFlow (Mini-POS & Kitchen Queue), Modular PHP/MySQL Apps |
+| **Interests** | Full-Stack Web, Algorithms & Numerical Methods, Computer Networking, Linux OS |
+| **Hobbies** | Wrestling & Gym, Acoustic Bass, Gaming |
+
 
 Tech Stack & Tools
 
