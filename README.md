@@ -1,4 +1,4 @@
-<!-- ==================== ANIMATED HEADER ==================== --> <p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=ANGGARA&fontSize=64&fontAlignY=38&desc=Informatics%20Engineering%20%7C%20Full-Stack%20Web%20%26%20Systems&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Header Banner"/> </p>
+<!-- ==================== ANIMATED HEADER ==================== --> <p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=6c5ce7&height=180&section=header&text=ANGGARA&fontColor=ffffff&fontSize=60&fontAlignY=40&animation=fadeIn" width="100%" alt="Header Banner"/> </p>
 
 <!-- ==================== TYPING ANIMATION ==================== --> <p align="center"> <a href="https://git.io/typing-svg"> <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3200&pause=1000&color=00F5D4&center=true&vCenter=true&width=650&lines=Hello+World%2C+I'm+Anggara+%F0%9F%91%8B;Full-Stack+Web+Dev+(PHP+%7C+MySQL+%7C+JS);Exploring+Networking+%26+Numerical+Methods;Building+clean+code+from+Lumajang%2C+ID+%F0%9F%9A%80" alt="Typing SVG" /> </a> </p>
 
@@ -24,8 +24,8 @@ Contribution Snake
 
 GitHub Stats
 
-<p align="center"> <img height="170" src="https://github-readme-stats.vercel.app/api?username=Anggaraardana&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4&icon_color=6c5ce7" alt="GitHub Stats" /> <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anggaraardana&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4" alt="Top Languages" /> </p>
+<p align="center"> <img height="170" src="https://github-readme-stats.vercel.app/api?username=Anggaraardana&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4&icon_color=6c5ce7&v=2" alt="GitHub Stats" /> <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anggaraardana&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4&v=2" alt="Top Languages" /> </p>
 
-<p align="center"> <img src="https://streak-stats.demolab.com?user=Anggaraardana&theme=tokyonight&hide_border=true&background=0d1117&ring=00f5d4&fire=6c5ce7&currStreakLabel=00f5d4" alt="GitHub Streak" /> </p>
+<p align="center"> <img src="https://streak-stats.demolab.com?user=Anggaraardana&theme=tokyonight&hide_border=true&background=0d1117&ring=00f5d4&fire=6c5ce7&currStreakLabel=00f5d4&v=2" alt="GitHub Streak" /> </p>
 
-<!-- ==================== ANIMATED FOOTER ==================== --> <p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" width="100%" alt="Footer Banner"/> </p>
+<!-- ==================== ANIMATED FOOTER ==================== --> <p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=6c5ce7&height=100&section=footer" width="100%" alt="Footer Banner"/> </p>
