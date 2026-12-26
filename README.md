@@ -18,6 +18,33 @@
   <img src="https://komarev.com/ghpvc/?username=USERNAME_GITHUB&label=PROFILE+VIEWS&color=6c5ce7&style=for-the-badge" alt="Profile views" />
 </p>
 
+### Tech Stack & Tools
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,python,c,cpp,linux,git,github,vscode&theme=dark&perline=6" alt="Tech Stack" />
+</p>
+
+### Contribution Snake
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/USERNAME_GITHUB/USERNAME_GITHUB/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/USERNAME_GITHUB/USERNAME_GITHUB/output/github-contribution-grid-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/USERNAME_GITHUB/USERNAME_GITHUB/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
+### GitHub Stats
+<p align="center">
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=USERNAME_GITHUB&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4&icon_color=6c5ce7" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME_GITHUB&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=USERNAME_GITHUB&theme=tokyonight&hide_border=true&background=0d1117&ring=00f5d4&fire=6c5ce7&currStreakLabel=00f5d4" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f5d4,50:6c5ce7,100:0d1117&height=120&section=footer" width="100%" alt="Footer Banner"/>
+</p>
 ---
 
 ### `whoami` — System Info
