@@ -24,8 +24,12 @@ Contribution Snake
 
 GitHub Stats
 
-<p align="center"> <img height="170" src="https://github-readme-stats.vercel.app/api?username=Anggaraardana&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4&icon_color=6c5ce7&v=2" alt="GitHub Stats" /> <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anggaraardana&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4&v=2" alt="Top Languages" /> </p>
+<p align="center"> <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile Details" /> </p>
 
-<p align="center"> <img src="https://streak-stats.demolab.com?user=Anggaraardana&theme=tokyonight&hide_border=true&background=0d1117&ring=00f5d4&fire=6c5ce7&currStreakLabel=00f5d4&v=2" alt="GitHub Streak" /> </p>
+<p align="center"> <img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub Stats" /> <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Top Languages" /> </p>
+
+<p align="center"> <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most Commit Language" /> <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive Time" /> </p>
+
+<p align="center"> <img src="https://streak-stats.demolab.com?user=Anggaraardana&theme=tokyonight&hide_border=true&background=0d1117&ring=00f5d4&fire=6c5ce7&currStreakLabel=00f5d4" alt="GitHub Streak" /> </p>
 
 <!-- ==================== ANIMATED FOOTER ==================== --> <p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=6c5ce7&height=100&section=footer" width="100%" alt="Footer Banner"/> </p>
