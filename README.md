@@ -4,16 +4,30 @@
 
 <!-- ==================== STATUS BADGES ==================== --> <p align="center"> <img src="https://img.shields.io/badge/Focus-Web_Dev_%26_Systems-6c5ce7?style=for-the-badge&logo=target&logoColor=white" alt="Focus" /> <img src="https://img.shields.io/badge/Stack-PHP_%7C_MySQL_%7C_JS-00f5d4?style=for-the-badge&logo=php&logoColor=0d1117" alt="Stack" /> <img src="https://img.shields.io/badge/OS-Linux_%26_Windows-1f2937?style=for-the-badge&logo=linux&logoColor=00f5d4" alt="OS" /> <img src="https://komarev.com/ghpvc/?username=Anggaraardana&label=PROFILE+VIEWS&color=6c5ce7&style=for-the-badge" alt="Profile views" /> </p>
 
-whoami — System Info
+### `whoami` — System Info
 
+```json
 {
   "name": "Anggaraardana",
   "role": "Informatics Engineering Student",
   "location": "Lumajang, East Java, Indonesia",
-  "currently_building": ["WarungFlow (Mini-POS & Kitchen Queue)", "Modular PHP/MySQL Apps"],
-  "interests": ["Full-Stack Web", "Algorithms & Numerical Methods", "Computer Networking", "Linux OS"],
-  "hobbies": ["Wrestling & Gym", "Acoustic Bass", "Gaming"]
+  "currently_building": [
+    "WarungFlow (Mini-POS & Kitchen Queue)",
+    "Modular PHP/MySQL Apps"
+  ],
+  "interests": [
+    "Full-Stack Web",
+    "Algorithms & Numerical Methods",
+    "Computer Networking",
+    "Linux OS"
+  ],
+  "hobbies": [
+    "Wrestling & Gym",
+    "Acoustic Bass",
+    "Gaming"
+  ]
 }
+```
 
 Tech Stack & Tools
 
