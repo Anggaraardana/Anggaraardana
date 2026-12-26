@@ -4,17 +4,15 @@
 
 <!-- ==================== STATUS BADGES ==================== --> <p align="center"> <img src="https://img.shields.io/badge/Focus-Web_Dev_%26_Systems-6c5ce7?style=for-the-badge&logo=target&logoColor=white" alt="Focus" /> <img src="https://img.shields.io/badge/Stack-PHP_%7C_MySQL_%7C_JS-00f5d4?style=for-the-badge&logo=php&logoColor=0d1117" alt="Stack" /> <img src="https://img.shields.io/badge/OS-Linux_%26_Windows-1f2937?style=for-the-badge&logo=linux&logoColor=00f5d4" alt="OS" /> <img src="https://komarev.com/ghpvc/?username=Anggaraardana&label=PROFILE+VIEWS&color=6c5ce7&style=for-the-badge" alt="Profile views" /> </p>
 
-### `whoami` — System Info
+whoami — System Info
 
-| | Info |
-| :--- | :--- |
-| **Name** | Anggaraardana |
-| **Role** | Informatics Engineering Student |
-| **Location** | Lumajang, East Java, Indonesia |
-| **Currently Building** | WarungFlow (Mini-POS & Kitchen Queue), Modular PHP/MySQL Apps |
-| **Interests** | Full-Stack Web, Algorithms & Numerical Methods, Computer Networking, Linux OS |
-| **Hobbies** | Wrestling & Gym, Acoustic Bass, Gaming |
+<p align="center"> <img src="https://img.shields.io/badge/Name-Anggaraardana-00f5d4?style=flat&labelColor=161b22" alt="Name" /> <img src="https://img.shields.io/badge/Role-Informatics_Engineering_Student-6c5ce7?style=flat&labelColor=161b22" alt="Role" /> <img src="https://img.shields.io/badge/Location-Lumajang%2C_East_Java%2C_ID-3b82f6?style=flat&labelColor=161b22" alt="Location" /> </p>
 
+<p align="center"> <b>Currently Building</b><br/> <img src="https://img.shields.io/badge/WarungFlow-Mini--POS_%26_Kitchen_Queue-00f5d4?style=flat&labelColor=161b22" alt="WarungFlow" /> <img src="https://img.shields.io/badge/Web_Apps-Modular_PHP%2FMySQL-6c5ce7?style=flat&labelColor=161b22" alt="Modular PHP/MySQL Apps" /> </p>
+
+<p align="center"> <b>Interests</b><br/> <img src="https://img.shields.io/badge/Full--Stack_Web-1f2937?style=flat&logo=globe&logoColor=00f5d4" alt="Full-Stack Web" /> <img src="https://img.shields.io/badge/Algorithms_%26_Numerical_Methods-1f2937?style=flat&logo=thealgorithms&logoColor=6c5ce7" alt="Algorithms" /> <img src="https://img.shields.io/badge/Computer_Networking-1f2937?style=flat&logo=cisco&logoColor=3b82f6" alt="Networking" /> <img src="https://img.shields.io/badge/Linux_OS-1f2937?style=flat&logo=linux&logoColor=00f5d4" alt="Linux OS" /> </p>
+
+<p align="center"> <b>Hobbies</b><br/> <img src="https://img.shields.io/badge/Wrestling_%26_Gym-1f2937?style=flat&logo=apple&logoColor=f43f5e" alt="Wrestling and Gym" /> <img src="https://img.shields.io/badge/Acoustic_Bass-1f2937?style=flat&logo=spotify&logoColor=00f5d4" alt="Acoustic Bass" /> <img src="https://img.shields.io/badge/Gaming-1f2937?style=flat&logo=steam&logoColor=6c5ce7" alt="Gaming" /> </p>
 
 Tech Stack & Tools
 
